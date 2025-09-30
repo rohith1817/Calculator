@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4facfe, #f093fb); /* Blue → Pink */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Glassmorphism Container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  width: 340px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 26px;
+}
+
+.calculator {
+  width: 100%;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 12px;
+  text-align: right;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  background: rgba(255,255,255,0.9);
+  color: #333;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #fff;
+}
+
+.operator {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.equal {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #ff6a88, #ff99ac);
+  color: white;
+}
+
+.equal:hover {
+  background: linear-gradient(135deg, #ff4b6b, #ff7f9e);
+}
